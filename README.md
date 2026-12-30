@@ -1,2 +1,2 @@
 # khushboo-demo
-This is demo class for github
+This is a demo for git &amp; github class
